@@ -1,0 +1,276 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manx Gym</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: blue;
+            transition: background-color 0.5s;
+        }
+
+        /* HEADER */
+        header {
+            background-color: blue;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 25px;
+            flex-wrap: wrap;
+        }
+
+        header img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        h1 {
+            color: white;
+            font-size: 40px;
+        }
+
+        /* NAVIGATION */
+        nav {
+            background-color: green;
+            padding: 15px;
+            text-align: right;
+        }
+
+        nav a {
+            display: inline-block;
+            padding: 10px;
+            margin: 5px;
+            text-decoration: none;
+            color: yellow;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            background-color: white;
+            color: green;
+            border-radius: 5px;
+        }
+
+        /* MENU BUTTON */
+        .menu-btn {
+            display: none;
+            background-color: green;
+            color: white;
+            border: none;
+            font-size: 28px;
+            padding: 8px 15px;
+            cursor: pointer;
+        }
+
+        /* MAIN SECTION */
+        .main {
+            background:
+                linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url("https://i.fbcd.co/products/resized/resized-750-500/gym-body-fitness-logo-man-and-woman-athletic-symbols-emblem-pw-ae271d847909ea34cab3b4bc490b94a334916286bcdcd13d1bf6fb05ad488c7e.jpg");
+
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            padding: 80px 20px;
+            min-height: 500px;
+            text-align: center;
+        }
+
+        h2 {
+            color: white;
+            font-size: 45px;
+            margin-bottom: 40px;
+        }
+
+        h3 {
+            color: white;
+            font-size: 35px;
+            margin-bottom: 30px;
+        }
+
+        h4 {
+            color: white;
+            font-size: 25px;
+            margin-bottom: 20px;
+        }
+
+        h5 {
+            color: aqua;
+            font-size: 22px;
+            margin-bottom: 35px;
+        }
+
+        .register {
+            display: inline-block;
+            background-color: green;
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-size: 20px;
+        }
+
+        .register:hover {
+            background-color: orange;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: aquamarine;
+            padding: 25px;
+            text-align: center;
+            font-size: 18px;
+        }
+
+        /* TABLET - ORANGE */
+        @media screen and (min-width: 601px) and (max-width: 900px) {
+            body {
+                background-color: orange;
+            }
+
+            header {
+                background-color: orange;
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                font-size: 16px;
+                margin: 3px;
+            }
+
+            h1 {
+                font-size: 35px;
+            }
+        }
+
+        /* MOBILE - YELLOW */
+        @media screen and (max-width: 600px) {
+            body {
+                background-color: yellow;
+            }
+
+            header {
+                background-color: yellow;
+                flex-direction: row;
+                justify-content: space-between;
+                padding: 10px;
+            }
+
+            h1 {
+                color: black;
+                font-size: 25px;
+            }
+
+            header img {
+                width: 55px;
+                height: 55px;
+            }
+
+            .menu-btn {
+                display: block;
+            }
+
+            nav {
+                display: none;
+                width: 100%;
+                text-align: center;
+            }
+
+            nav.active {
+                display: block;
+            }
+
+            nav a {
+                display: block;
+                font-size: 18px;
+                padding: 12px;
+                margin: 5px 0;
+            }
+
+            .main {
+                padding: 60px 15px;
+                min-height: 400px;
+            }
+
+            h2 {
+                font-size: 32px;
+                margin-bottom: 30px;
+            }
+
+            h3 {
+                font-size: 26px;
+            }
+
+            h4 {
+                font-size: 22px;
+            }
+
+            h5 {
+                font-size: 19px;
+            }
+
+            footer {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <img src="https://i.fbcd.co/products/resized/resized-750-500/gym-body-fitness-logo-man-and-woman-athletic-symbols-emblem-pw-ae271d847909ea34cab3b4bc490b94a334916286bcdcd13d1bf6fb05ad488c7e.jpg" alt="Manx Gym Logo">
+
+        <h1>MANX GYM</h1>
+
+        <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav id="menu">
+        <a href="home pag.html">Home Page</a>
+        <a href="about.html">About</a>
+        <a href="courses.html">Courses</a>
+        <a href="payment.html">Payment</a>
+        <a href="project.html">Project</a>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <section class="main">
+        <h2>OUR BUSINESS</h2>
+        <h3>WELCOME</h3>
+        <h4>PROMOTION</h4>
+        <h5>SERVICES</h5>
+        <a class="register" href="regist.html">REGISTER</a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <address>Address: Addis Ababa</address>
+        <address>Phone Number: 09875346</address>
+        <p>Copyright &copy; 2026 Manx Gym</p>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        function toggleMenu() {
+            document.getElementById("menu").classList.toggle("active");
+        }
+    </script>
+
+</body>
+</html>
